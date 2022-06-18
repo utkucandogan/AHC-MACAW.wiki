@@ -1,0 +1,1 @@
+Node class is the base class that uses MAC and Application layer. It is used with simulations. For experiments, NodeUsrp is used. It also uses physical layer in order to support experiments.
